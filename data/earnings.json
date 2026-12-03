@@ -1,60 +1,12 @@
 {
-  "generatedAt": "2026-12-02T11:48:08.438Z",
+  "generatedAt": "2026-12-03T15:51:46.218Z",
   "events": [
-    {
-      "id": "earn-CRM-2026-12-02",
-      "title": "Salesforce, Inc. (CRM) Earnings Call",
-      "category": "earnings",
-      "date": "2026-12-02",
-      "description": "Reports after market close. EPS forecast: $2.41 | Market cap: $159,299,879,000",
-      "link": "https://www.nasdaq.com/market-activity/stocks/crm/earnings"
-    },
-    {
-      "id": "earn-BMO-2026-12-02",
-      "title": "Bank Of Montreal (BMO) Earnings Call",
-      "category": "earnings",
-      "date": "2026-12-02",
-      "description": "Reports before market open. EPS forecast: $2.66 | Market cap: $110,520,353,000",
-      "link": "https://www.nasdaq.com/market-activity/stocks/bmo/earnings"
-    },
-    {
-      "id": "earn-BNS-2026-12-02",
-      "title": "Bank of Nova Scotia (The) (BNS) Earnings Call",
-      "category": "earnings",
-      "date": "2026-12-02",
-      "description": "Reports before market open. EPS forecast: $1.54 | Market cap: $103,839,236,000",
-      "link": "https://www.nasdaq.com/market-activity/stocks/bns/earnings"
-    },
-    {
-      "id": "earn-SNOW-2026-12-02",
-      "title": "Snowflake Inc. (SNOW) Earnings Call",
-      "category": "earnings",
-      "date": "2026-12-02",
-      "description": "Reports after market close. EPS forecast: ($0.32) | Market cap: $102,738,887,000",
-      "link": "https://www.nasdaq.com/market-activity/stocks/snow/earnings"
-    },
-    {
-      "id": "earn-FIVE-2026-12-02",
-      "title": "Five Below, Inc. (FIVE) Earnings Call",
-      "category": "earnings",
-      "date": "2026-12-02",
-      "description": "Reports after market close. EPS forecast: $1.18 | Market cap: $11,894,700,000",
-      "link": "https://www.nasdaq.com/market-activity/stocks/five/earnings"
-    },
-    {
-      "id": "earn-NTSK-2026-12-02",
-      "title": "Netskope, Inc. (NTSK) Earnings Call",
-      "category": "earnings",
-      "date": "2026-12-02",
-      "description": "Reports after market close. EPS forecast: ($0.21) | Market cap: $11,701,953,500",
-      "link": "https://www.nasdaq.com/market-activity/stocks/ntsk/earnings"
-    },
     {
       "id": "earn-RY-2026-12-03",
       "title": "Royal Bank Of Canada (RY) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports before market open. EPS forecast: $2.94 | Market cap: $260,498,407,000",
+      "description": "Reports before market open. EPS forecast: $2.94 | Market cap: $256,750,928,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/ry/earnings"
     },
     {
@@ -62,7 +14,7 @@
       "title": "Toronto Dominion Bank (The) (TD) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports before market open. EPS forecast: $1.76 | Market cap: $189,472,113,000",
+      "description": "Reports before market open. EPS forecast: $1.76 | Market cap: $188,289,434,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/td/earnings"
     },
     {
@@ -70,7 +22,7 @@
       "title": "Canadian Imperial Bank of Commerce (CM) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports before market open. EPS forecast: $1.73 | Market cap: $94,658,888,000",
+      "description": "Reports before market open. EPS forecast: $1.73 | Market cap: $93,759,799,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/cm/earnings"
     },
     {
@@ -78,7 +30,7 @@
       "title": "Veeva Systems Inc. (VEEV) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports after market close. EPS forecast: $1.68 | Market cap: $42,881,561,000",
+      "description": "Reports after market close. EPS forecast: $1.68 | Market cap: $43,020,800,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/veev/earnings"
     },
     {
@@ -86,7 +38,7 @@
       "title": "Kroger Company (The) (KR) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports before market open. EPS forecast: $1.17 | Market cap: $39,604,879,000",
+      "description": "Reports before market open. EPS forecast: $1.16 | Market cap: $39,161,938,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/kr/earnings"
     },
     {
@@ -94,7 +46,7 @@
       "title": "Dollar General Corporation (DG) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports before market open. EPS forecast: $1.40 | Market cap: $30,438,498,300",
+      "description": "Reports before market open. EPS forecast: $1.41 | Market cap: $29,657,516,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/dg/earnings"
     },
     {
@@ -102,7 +54,7 @@
       "title": "Ulta Beauty, Inc. (ULTA) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports after market close. EPS forecast: $5.65 | Market cap: $27,783,376,900",
+      "description": "Reports after market close. EPS forecast: $5.71 | Market cap: $27,563,175,900",
       "link": "https://www.nasdaq.com/market-activity/stocks/ulta/earnings"
     },
     {
@@ -110,7 +62,7 @@
       "title": "Samsara Inc. (IOT) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports after market close. EPS forecast: $0.03 | Market cap: $23,705,298,900",
+      "description": "Reports after market close. EPS forecast: $0.03 | Market cap: $23,711,154,200",
       "link": "https://www.nasdaq.com/market-activity/stocks/iot/earnings"
     },
     {
@@ -118,7 +70,7 @@
       "title": "DocuSign, Inc. (DOCU) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports after market close. EPS forecast: $0.53 | Market cap: $14,456,904,700",
+      "description": "Reports after market close. EPS forecast: $0.53 | Market cap: $14,546,617,300",
       "link": "https://www.nasdaq.com/market-activity/stocks/docu/earnings"
     },
     {
@@ -126,7 +78,7 @@
       "title": "Brown Forman Corporation (BF.A) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports before market open. EPS forecast: N/A | Market cap: $13,394,247,700",
+      "description": "Reports before market open. EPS forecast: N/A | Market cap: $13,476,843,500",
       "link": "https://www.nasdaq.com/market-activity/stocks/bf.a/earnings"
     },
     {
@@ -134,7 +86,7 @@
       "title": "Brown Forman Corporation (BF.B) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports before market open. EPS forecast: $0.46 | Market cap: $13,394,247,700",
+      "description": "Reports before market open. EPS forecast: $0.46 | Market cap: $13,476,843,500",
       "link": "https://www.nasdaq.com/market-activity/stocks/bf.b/earnings"
     },
     {
@@ -142,7 +94,7 @@
       "title": "Guidewire Software, Inc. (GWRE) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports after market close. EPS forecast: $0.36 | Market cap: $12,359,147,500",
+      "description": "Reports after market close. EPS forecast: $0.36 | Market cap: $12,617,783,300",
       "link": "https://www.nasdaq.com/market-activity/stocks/gwre/earnings"
     },
     {
@@ -150,7 +102,7 @@
       "title": "Hormel Foods Corporation (HRL) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports before market open. EPS forecast: $0.38 | Market cap: $12,256,312,300",
+      "description": "Reports before market open. EPS forecast: $0.38 | Market cap: $12,217,787,400",
       "link": "https://www.nasdaq.com/market-activity/stocks/hrl/earnings"
     },
     {
@@ -158,7 +110,7 @@
       "title": "The Cooper Companies, Inc.  (COO) Earnings Call",
       "category": "earnings",
       "date": "2026-12-03",
-      "description": "Reports after market close. EPS forecast: $1.07 | Market cap: $11,565,245,400",
+      "description": "Reports after market close. EPS forecast: $1.07 | Market cap: $11,162,116,100",
       "link": "https://www.nasdaq.com/market-activity/stocks/coo/earnings"
     },
     {
@@ -166,15 +118,23 @@
       "title": "Toll Brothers, Inc. (TOL) Earnings Call",
       "category": "earnings",
       "date": "2026-12-07",
-      "description": "Reports after market close. EPS forecast: $4.88 | Market cap: $13,815,600,100",
+      "description": "Reports after market close. EPS forecast: $4.88 | Market cap: $13,583,389,700",
       "link": "https://www.nasdaq.com/market-activity/stocks/tol/earnings"
+    },
+    {
+      "id": "earn-BHP-2026-12-08",
+      "title": "BHP Group Limited (BHP) Earnings Call",
+      "category": "earnings",
+      "date": "2026-12-08",
+      "description": "Reports time TBD. EPS forecast: N/A | Market cap: $188,325,249,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/bhp/earnings"
     },
     {
       "id": "earn-SNPS-2026-12-08",
       "title": "Synopsys, Inc. (SNPS) Earnings Call",
       "category": "earnings",
       "date": "2026-12-08",
-      "description": "Reports after market close. EPS forecast: $3.09 | Market cap: $81,903,583,000",
+      "description": "Reports after market close. EPS forecast: $3.09 | Market cap: $83,538,248,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/snps/earnings"
     },
     {
@@ -182,7 +142,7 @@
       "title": "AutoZone, Inc. (AZO) Earnings Call",
       "category": "earnings",
       "date": "2026-12-08",
-      "description": "Reports before market open. EPS forecast: $36.04 | Market cap: $52,567,818,000",
+      "description": "Reports before market open. EPS forecast: $36.06 | Market cap: $51,839,713,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/azo/earnings"
     },
     {
@@ -190,7 +150,7 @@
       "title": "Sunbelt Rentals Holdings, Inc. (SUNB) Earnings Call",
       "category": "earnings",
       "date": "2026-12-08",
-      "description": "Reports before market open. EPS forecast: $1.16 | Market cap: $32,695,140,400",
+      "description": "Reports before market open. EPS forecast: $1.16 | Market cap: $33,629,405,200",
       "link": "https://www.nasdaq.com/market-activity/stocks/sunb/earnings"
     },
     {
@@ -198,7 +158,7 @@
       "title": "Caseys General Stores, Inc. (CASY) Earnings Call",
       "category": "earnings",
       "date": "2026-12-08",
-      "description": "Reports after market close. EPS forecast: $5.92 | Market cap: $25,394,221,100",
+      "description": "Reports after market close. EPS forecast: $5.78 | Market cap: $25,559,803,900",
       "link": "https://www.nasdaq.com/market-activity/stocks/casy/earnings"
     },
     {
@@ -206,7 +166,7 @@
       "title": "SailPoint, Inc. (SAIL) Earnings Call",
       "category": "earnings",
       "date": "2026-12-08",
-      "description": "Reports before market open. EPS forecast: $0.08 | Market cap: $13,650,497,500",
+      "description": "Reports before market open. EPS forecast: $0.08 | Market cap: $13,370,750,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/sail/earnings"
     },
     {
@@ -214,7 +174,7 @@
       "title": "GameStop Corporation (GME) Earnings Call",
       "category": "earnings",
       "date": "2026-12-08",
-      "description": "Reports time TBD. EPS forecast: $0.20 | Market cap: $12,900,089,900",
+      "description": "Reports time TBD. EPS forecast: $0.20 | Market cap: $12,920,270,800",
       "link": "https://www.nasdaq.com/market-activity/stocks/gme/earnings"
     },
     {
@@ -222,7 +182,7 @@
       "title": "lululemon athletica inc. (LULU) Earnings Call",
       "category": "earnings",
       "date": "2026-12-08",
-      "description": "Reports after market close. EPS forecast: $0.98 | Market cap: $10,671,336,400",
+      "description": "Reports after market close. EPS forecast: $0.98 | Market cap: $10,970,167,300",
       "link": "https://www.nasdaq.com/market-activity/stocks/lulu/earnings"
     },
     {
@@ -230,7 +190,7 @@
       "title": "Broadcom Inc. (AVGO) Earnings Call",
       "category": "earnings",
       "date": "2026-12-09",
-      "description": "Reports after market close. EPS forecast: $3.45 | Market cap: $1,548,088,120,000",
+      "description": "Reports after market close. EPS forecast: $3.45 | Market cap: $1,631,913,120,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/avgo/earnings"
     },
     {
@@ -238,7 +198,7 @@
       "title": "Adobe Inc. (ADBE) Earnings Call",
       "category": "earnings",
       "date": "2026-12-09",
-      "description": "Reports after market close. EPS forecast: $5.11 | Market cap: $88,126,554,000",
+      "description": "Reports after market close. EPS forecast: $5.11 | Market cap: $86,846,087,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/adbe/earnings"
     },
     {
@@ -246,7 +206,7 @@
       "title": "Costco Wholesale Corporation (COST) Earnings Call",
       "category": "earnings",
       "date": "2026-12-10",
-      "description": "Reports after market close. EPS forecast: $4.89 | Market cap: $478,460,051,000",
+      "description": "Reports after market close. EPS forecast: $4.89 | Market cap: $477,276,897,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/cost/earnings"
     },
     {
@@ -254,7 +214,7 @@
       "title": "Ciena Corporation (CIEN) Earnings Call",
       "category": "earnings",
       "date": "2026-12-10",
-      "description": "Reports before market open. EPS forecast: $1.77 | Market cap: $39,197,295,000",
+      "description": "Reports before market open. EPS forecast: $1.77 | Market cap: $41,990,922,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/cien/earnings"
     },
     {
@@ -262,7 +222,7 @@
       "title": "Oracle Corporation (ORCL) Earnings Call",
       "category": "earnings",
       "date": "2026-12-14",
-      "description": "Reports after market close. EPS forecast: $1.56 | Market cap: $333,941,408,000",
+      "description": "Reports after market close. EPS forecast: $1.56 | Market cap: $330,282,697,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/orcl/earnings"
     },
     {
@@ -270,7 +230,7 @@
       "title": "Lennar Corporation (LEN) Earnings Call",
       "category": "earnings",
       "date": "2026-12-15",
-      "description": "Reports time TBD. EPS forecast: $1.44 | Market cap: $19,574,431,700",
+      "description": "Reports time TBD. EPS forecast: $1.44 | Market cap: $18,915,448,800",
       "link": "https://www.nasdaq.com/market-activity/stocks/len/earnings"
     },
     {
@@ -278,7 +238,7 @@
       "title": "Lennar Corporation (LEN.B) Earnings Call",
       "category": "earnings",
       "date": "2026-12-15",
-      "description": "Reports time TBD. EPS forecast: N/A | Market cap: $19,574,431,700",
+      "description": "Reports time TBD. EPS forecast: N/A | Market cap: $18,915,448,800",
       "link": "https://www.nasdaq.com/market-activity/stocks/len.b/earnings"
     },
     {
@@ -286,7 +246,7 @@
       "title": "Nordson Corporation (NDSN) Earnings Call",
       "category": "earnings",
       "date": "2026-12-15",
-      "description": "Reports after market close. EPS forecast: $3.46 | Market cap: $18,101,180,400",
+      "description": "Reports after market close. EPS forecast: $3.46 | Market cap: $18,585,206,800",
       "link": "https://www.nasdaq.com/market-activity/stocks/ndsn/earnings"
     },
     {
@@ -294,7 +254,7 @@
       "title": "Jabil Inc. (JBL) Earnings Call",
       "category": "earnings",
       "date": "2026-12-16",
-      "description": "Reports time TBD. EPS forecast: $3.64 | Market cap: $25,325,541,400",
+      "description": "Reports time TBD. EPS forecast: $3.64 | Market cap: $26,623,019,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/jbl/earnings"
     },
     {
@@ -302,7 +262,7 @@
       "title": "Toro Company (The) (TTC) Earnings Call",
       "category": "earnings",
       "date": "2026-12-16",
-      "description": "Reports before market open. EPS forecast: $0.97 | Market cap: $10,039,997,400",
+      "description": "Reports before market open. EPS forecast: $0.97 | Market cap: $10,054,197,200",
       "link": "https://www.nasdaq.com/market-activity/stocks/ttc/earnings"
     },
     {
@@ -310,7 +270,7 @@
       "title": "Micron Technology, Inc. (MU) Earnings Call",
       "category": "earnings",
       "date": "2026-12-17",
-      "description": "Reports after market close. EPS forecast: $37.95 | Market cap: $782,117,830,000",
+      "description": "Reports after market close. EPS forecast: $37.95 | Market cap: $828,696,490,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/mu/earnings"
     },
     {
@@ -318,7 +278,7 @@
       "title": "Accenture plc (ACN) Earnings Call",
       "category": "earnings",
       "date": "2026-12-17",
-      "description": "Reports before market open. EPS forecast: $3.91 | Market cap: $159,390,089,000",
+      "description": "Reports before market open. EPS forecast: $3.90 | Market cap: $152,241,439,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/acn/earnings"
     },
     {
@@ -326,7 +286,7 @@
       "title": "Cintas Corporation (CTAS) Earnings Call",
       "category": "earnings",
       "date": "2026-12-17",
-      "description": "Reports time TBD. EPS forecast: $1.36 | Market cap: $89,659,556,000",
+      "description": "Reports time TBD. EPS forecast: $1.36 | Market cap: $89,004,384,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/ctas/earnings"
     },
     {
@@ -334,7 +294,7 @@
       "title": "Nike, Inc. (NKE) Earnings Call",
       "category": "earnings",
       "date": "2026-12-17",
-      "description": "Reports after market close. EPS forecast: $0.34 | Market cap: $53,872,153,000",
+      "description": "Reports after market close. EPS forecast: $0.34 | Market cap: $52,520,522,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/nke/earnings"
     },
     {
@@ -342,7 +302,7 @@
       "title": "Heico Corporation (HEI) Earnings Call",
       "category": "earnings",
       "date": "2026-12-17",
-      "description": "Reports time TBD. EPS forecast: $1.62 | Market cap: $47,823,585,000",
+      "description": "Reports time TBD. EPS forecast: $1.62 | Market cap: $48,164,594,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/hei/earnings"
     },
     {
@@ -350,7 +310,7 @@
       "title": "Heico Corporation (HEI.A) Earnings Call",
       "category": "earnings",
       "date": "2026-12-17",
-      "description": "Reports time TBD. EPS forecast: N/A | Market cap: $47,823,585,000",
+      "description": "Reports time TBD. EPS forecast: N/A | Market cap: $48,164,594,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/hei.a/earnings"
     },
     {
@@ -358,7 +318,7 @@
       "title": "General Mills, Inc. (GIS) Earnings Call",
       "category": "earnings",
       "date": "2026-12-17",
-      "description": "Reports before market open. EPS forecast: $0.96 | Market cap: $18,387,890,200",
+      "description": "Reports before market open. EPS forecast: $0.96 | Market cap: $17,965,488,100",
       "link": "https://www.nasdaq.com/market-activity/stocks/gis/earnings"
     },
     {
@@ -366,7 +326,7 @@
       "title": "Korea Electric Power Corporation (KEP) Earnings Call",
       "category": "earnings",
       "date": "2026-12-17",
-      "description": "Reports time TBD. EPS forecast: $1.17 | Market cap: $12,646,691,800",
+      "description": "Reports time TBD. EPS forecast: $1.17 | Market cap: $12,864,960,500",
       "link": "https://www.nasdaq.com/market-activity/stocks/kep/earnings"
     },
     {
@@ -374,7 +334,7 @@
       "title": "FactSet Research Systems Inc. (FDS) Earnings Call",
       "category": "earnings",
       "date": "2026-12-17",
-      "description": "Reports before market open. EPS forecast: $5.03 | Market cap: $11,333,619,700",
+      "description": "Reports before market open. EPS forecast: $5.03 | Market cap: $11,384,409,100",
       "link": "https://www.nasdaq.com/market-activity/stocks/fds/earnings"
     },
     {
@@ -382,7 +342,7 @@
       "title": "Paychex, Inc. (PAYX) Earnings Call",
       "category": "earnings",
       "date": "2026-12-18",
-      "description": "Reports time TBD. EPS forecast: $1.29 | Market cap: $41,044,550,000",
+      "description": "Reports time TBD. EPS forecast: $1.29 | Market cap: $40,692,130,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/payx/earnings"
     },
     {
@@ -390,7 +350,7 @@
       "title": "Carnival Corporation Ltd. (CCL) Earnings Call",
       "category": "earnings",
       "date": "2026-12-18",
-      "description": "Reports time TBD. EPS forecast: $0.22 | Market cap: $38,509,634,000",
+      "description": "Reports time TBD. EPS forecast: $0.22 | Market cap: $40,176,951,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/ccl/earnings"
     },
     {
@@ -398,7 +358,7 @@
       "title": "Darden Restaurants, Inc. (DRI) Earnings Call",
       "category": "earnings",
       "date": "2026-12-18",
-      "description": "Reports before market open. EPS forecast: $2.28 | Market cap: $27,636,363,300",
+      "description": "Reports before market open. EPS forecast: $2.28 | Market cap: $27,523,221,500",
       "link": "https://www.nasdaq.com/market-activity/stocks/dri/earnings"
     },
     {
@@ -406,7 +366,7 @@
       "title": "Constellation Brands Inc (STZ) Earnings Call",
       "category": "earnings",
       "date": "2027-01-06",
-      "description": "Reports time TBD. EPS forecast: $2.74 | Market cap: $23,579,500,500",
+      "description": "Reports time TBD. EPS forecast: $2.74 | Market cap: $24,296,902,700",
       "link": "https://www.nasdaq.com/market-activity/stocks/stz/earnings"
     },
     {
@@ -414,7 +374,7 @@
       "title": "The Bank Of New York Mellon Corporation  (BNY) Earnings Call",
       "category": "earnings",
       "date": "2027-01-12",
-      "description": "Reports time TBD. EPS forecast: $2.37 | Market cap: $99,777,389,000",
+      "description": "Reports time TBD. EPS forecast: $2.37 | Market cap: $101,567,300,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/bny/earnings"
     },
     {
@@ -422,7 +382,7 @@
       "title": "Delta Air Lines, Inc. (DAL) Earnings Call",
       "category": "earnings",
       "date": "2027-01-12",
-      "description": "Reports time TBD. EPS forecast: $1.42 | Market cap: $55,152,796,000",
+      "description": "Reports time TBD. EPS forecast: $1.42 | Market cap: $54,758,048,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/dal/earnings"
     },
     {
@@ -430,7 +390,7 @@
       "title": "Wells Fargo & Company (WFC) Earnings Call",
       "category": "earnings",
       "date": "2027-01-13",
-      "description": "Reports time TBD. EPS forecast: $1.88 | Market cap: $244,320,600,000",
+      "description": "Reports time TBD. EPS forecast: $1.88 | Market cap: $244,620,788,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/wfc/earnings"
     },
     {
@@ -438,7 +398,7 @@
       "title": "Citigroup Inc. (C) Earnings Call",
       "category": "earnings",
       "date": "2027-01-13",
-      "description": "Reports time TBD. EPS forecast: $2.39 | Market cap: $193,857,028,000",
+      "description": "Reports time TBD. EPS forecast: $2.39 | Market cap: $197,117,772,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/c/earnings"
     },
     {
@@ -446,7 +406,7 @@
       "title": "Infosys Limited (INFY) Earnings Call",
       "category": "earnings",
       "date": "2027-01-13",
-      "description": "Reports time TBD. EPS forecast: $0.20 | Market cap: $52,529,865,000",
+      "description": "Reports time TBD. EPS forecast: $0.20 | Market cap: $52,286,480,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/infy/earnings"
     },
     {
@@ -454,7 +414,7 @@
       "title": "J P Morgan Chase & Co (JPM) Earnings Call",
       "category": "earnings",
       "date": "2027-01-14",
-      "description": "Reports before market open. EPS forecast: $5.94 | Market cap: $855,929,520,000",
+      "description": "Reports before market open. EPS forecast: $5.94 | Market cap: $860,709,580,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/jpm/earnings"
     },
     {
@@ -462,7 +422,7 @@
       "title": "TD SYNNEX Corporation (SNX) Earnings Call",
       "category": "earnings",
       "date": "2027-01-14",
-      "description": "Reports time TBD. EPS forecast: $5.64 | Market cap: $18,302,556,200",
+      "description": "Reports time TBD. EPS forecast: $5.64 | Market cap: $18,887,325,700",
       "link": "https://www.nasdaq.com/market-activity/stocks/snx/earnings"
     },
     {
@@ -470,7 +430,7 @@
       "title": "RPM International Inc. (RPM) Earnings Call",
       "category": "earnings",
       "date": "2027-01-14",
-      "description": "Reports time TBD. EPS forecast: $1.26 | Market cap: $13,598,917,600",
+      "description": "Reports time TBD. EPS forecast: $1.26 | Market cap: $13,527,498,800",
       "link": "https://www.nasdaq.com/market-activity/stocks/rpm/earnings"
     },
     {
@@ -478,7 +438,7 @@
       "title": "Bank of America Corporation (BAC) Earnings Call",
       "category": "earnings",
       "date": "2027-01-15",
-      "description": "Reports before market open. EPS forecast: $1.13 | Market cap: $335,626,174,000",
+      "description": "Reports before market open. EPS forecast: $1.13 | Market cap: $336,040,165,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/bac/earnings"
     },
     {
@@ -486,7 +446,7 @@
       "title": "HDFC Bank Limited (HDB) Earnings Call",
       "category": "earnings",
       "date": "2027-01-15",
-      "description": "Reports time TBD. EPS forecast: $0.41 | Market cap: $147,519,783,000",
+      "description": "Reports time TBD. EPS forecast: $0.41 | Market cap: $144,954,212,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/hdb/earnings"
     },
     {
@@ -494,7 +454,7 @@
       "title": "ICICI Bank Limited (IBN) Earnings Call",
       "category": "earnings",
       "date": "2027-01-15",
-      "description": "Reports time TBD. EPS forecast: $0.43 | Market cap: $130,600,452,000",
+      "description": "Reports time TBD. EPS forecast: $0.43 | Market cap: $130,135,048,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/ibn/earnings"
     },
     {
@@ -502,7 +462,7 @@
       "title": "U.S. Bancorp (USB) Earnings Call",
       "category": "earnings",
       "date": "2027-01-15",
-      "description": "Reports before market open. EPS forecast: $1.43 | Market cap: $91,435,696,000",
+      "description": "Reports before market open. EPS forecast: $1.43 | Market cap: $90,656,588,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/usb/earnings"
     },
     {
@@ -510,7 +470,7 @@
       "title": "PNC Financial Services Group, Inc. (The) (PNC) Earnings Call",
       "category": "earnings",
       "date": "2027-01-15",
-      "description": "Reports time TBD. EPS forecast: $5.09 | Market cap: $87,303,062,000",
+      "description": "Reports time TBD. EPS forecast: $5.09 | Market cap: $86,565,061,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/pnc/earnings"
     },
     {
@@ -518,7 +478,7 @@
       "title": "State Street Corporation (STT) Earnings Call",
       "category": "earnings",
       "date": "2027-01-15",
-      "description": "Reports time TBD. EPS forecast: $3.66 | Market cap: $44,571,824,000",
+      "description": "Reports time TBD. EPS forecast: $3.66 | Market cap: $45,107,818,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/stt/earnings"
     },
     {
@@ -526,7 +486,7 @@
       "title": "M&T Bank Corporation (MTB) Earnings Call",
       "category": "earnings",
       "date": "2027-01-15",
-      "description": "Reports time TBD. EPS forecast: $5 | Market cap: $30,712,180,700",
+      "description": "Reports time TBD. EPS forecast: $5 | Market cap: $30,093,977,600",
       "link": "https://www.nasdaq.com/market-activity/stocks/mtb/earnings"
     },
     {
@@ -534,7 +494,7 @@
       "title": "Regions Financial Corporation (RF) Earnings Call",
       "category": "earnings",
       "date": "2027-01-15",
-      "description": "Reports time TBD. EPS forecast: $0.70 | Market cap: $23,547,025,400",
+      "description": "Reports time TBD. EPS forecast: $0.70 | Market cap: $22,969,808,900",
       "link": "https://www.nasdaq.com/market-activity/stocks/rf/earnings"
     },
     {
@@ -542,7 +502,7 @@
       "title": "Wipro Limited (WIT) Earnings Call",
       "category": "earnings",
       "date": "2027-01-15",
-      "description": "Reports time TBD. EPS forecast: $0.04 | Market cap: $21,787,809,800",
+      "description": "Reports time TBD. EPS forecast: $0.04 | Market cap: $21,688,774,700",
       "link": "https://www.nasdaq.com/market-activity/stocks/wit/earnings"
     },
     {
@@ -550,7 +510,7 @@
       "title": "Space Exploration Technologies Corp. (SPCX) Earnings Call",
       "category": "earnings",
       "date": "2027-01-19",
-      "description": "Reports time TBD. EPS forecast: $0.31 | Market cap: $1,873,100,280,000",
+      "description": "Reports time TBD. EPS forecast: $0.31 | Market cap: $1,899,583,370,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/spcx/earnings"
     },
     {
@@ -558,7 +518,7 @@
       "title": "Netflix, Inc. (NFLX) Earnings Call",
       "category": "earnings",
       "date": "2027-01-19",
-      "description": "Reports time TBD. EPS forecast: $0.67 | Market cap: $252,867,543,000",
+      "description": "Reports time TBD. EPS forecast: $0.67 | Market cap: $247,200,825,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/nflx/earnings"
     },
     {
@@ -566,7 +526,7 @@
       "title": "3M Company (MMM) Earnings Call",
       "category": "earnings",
       "date": "2027-01-19",
-      "description": "Reports time TBD. EPS forecast: $2.05 | Market cap: $98,199,290,000",
+      "description": "Reports time TBD. EPS forecast: $2.05 | Market cap: $99,170,738,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/mmm/earnings"
     },
     {
@@ -574,7 +534,7 @@
       "title": "Fastenal Company (FAST) Earnings Call",
       "category": "earnings",
       "date": "2027-01-19",
-      "description": "Reports time TBD. EPS forecast: $0.31 | Market cap: $60,646,355,000",
+      "description": "Reports time TBD. EPS forecast: $0.31 | Market cap: $61,105,279,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/fast/earnings"
     },
     {
@@ -582,7 +542,7 @@
       "title": "Fifth Third Bancorp (FITB) Earnings Call",
       "category": "earnings",
       "date": "2027-01-19",
-      "description": "Reports time TBD. EPS forecast: $1.20 | Market cap: $46,411,248,000",
+      "description": "Reports time TBD. EPS forecast: $1.20 | Market cap: $45,905,203,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/fitb/earnings"
     },
     {
@@ -590,31 +550,31 @@
       "title": "D.R. Horton, Inc. (DHI) Earnings Call",
       "category": "earnings",
       "date": "2027-01-19",
-      "description": "Reports time TBD. EPS forecast: $1.37 | Market cap: $40,599,601,000",
+      "description": "Reports time TBD. EPS forecast: $1.37 | Market cap: $39,489,217,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/dhi/earnings"
-    },
-    {
-      "id": "earn-IBKR-2027-01-19",
-      "title": "Interactive Brokers Group, Inc. (IBKR) Earnings Call",
-      "category": "earnings",
-      "date": "2027-01-19",
-      "description": "Reports time TBD. EPS forecast: $0.72 | Market cap: $35,817,857,000",
-      "link": "https://www.nasdaq.com/market-activity/stocks/ibkr/earnings"
     },
     {
       "id": "earn-UAL-2027-01-19",
       "title": "United Airlines Holdings, Inc. (UAL) Earnings Call",
       "category": "earnings",
       "date": "2027-01-19",
-      "description": "Reports time TBD. EPS forecast: $1.22 | Market cap: $34,695,471,000",
+      "description": "Reports time TBD. EPS forecast: $1.32 | Market cap: $34,760,450,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/ual/earnings"
+    },
+    {
+      "id": "earn-IBKR-2027-01-19",
+      "title": "Interactive Brokers Group, Inc. (IBKR) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-19",
+      "description": "Reports time TBD. EPS forecast: $0.72 | Market cap: $34,712,281,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/ibkr/earnings"
     },
     {
       "id": "earn-KEY-2027-01-19",
       "title": "KeyCorp (KEY) Earnings Call",
       "category": "earnings",
       "date": "2027-01-19",
-      "description": "Reports time TBD. EPS forecast: $0.50 | Market cap: $21,478,629,400",
+      "description": "Reports time TBD. EPS forecast: $0.50 | Market cap: $21,077,356,500",
       "link": "https://www.nasdaq.com/market-activity/stocks/key/earnings"
     },
     {
@@ -622,7 +582,7 @@
       "title": "Johnson & Johnson (JNJ) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $2.91 | Market cap: $652,284,790,000",
+      "description": "Reports time TBD. EPS forecast: $2.91 | Market cap: $644,027,710,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/jnj/earnings"
     },
     {
@@ -630,7 +590,7 @@
       "title": "The Charles Schwab Corporation (SCHW) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $1.72 | Market cap: $161,934,049,000",
+      "description": "Reports time TBD. EPS forecast: $1.72 | Market cap: $159,414,075,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/schw/earnings"
     },
     {
@@ -638,7 +598,7 @@
       "title": "Prologis, Inc. (PLD) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $1.55 | Market cap: $120,410,989,000",
+      "description": "Reports time TBD. EPS forecast: $1.55 | Market cap: $121,656,156,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/pld/earnings"
     },
     {
@@ -646,7 +606,7 @@
       "title": "The Travelers Companies, Inc. (TRV) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $9.73 | Market cap: $82,724,545,000",
+      "description": "Reports time TBD. EPS forecast: $9.73 | Market cap: $83,626,303,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/trv/earnings"
     },
     {
@@ -654,7 +614,7 @@
       "title": "Kinder Morgan, Inc. (KMI) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $0.37 | Market cap: $71,242,334,000",
+      "description": "Reports time TBD. EPS forecast: $0.37 | Market cap: $74,628,456,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/kmi/earnings"
     },
     {
@@ -662,7 +622,7 @@
       "title": "TE Connectivity plc (TEL) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $3.30 | Market cap: $61,564,903,000",
+      "description": "Reports time TBD. EPS forecast: $3.30 | Market cap: $61,060,321,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/tel/earnings"
     },
     {
@@ -670,7 +630,7 @@
       "title": "Truist Financial Corporation (TFC) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $1.22 | Market cap: $57,347,670,000",
+      "description": "Reports time TBD. EPS forecast: $1.22 | Market cap: $56,664,531,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/tfc/earnings"
     },
     {
@@ -678,7 +638,7 @@
       "title": "Teledyne Technologies Incorporated (TDY) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $6.76 | Market cap: $29,866,125,300",
+      "description": "Reports time TBD. EPS forecast: $6.76 | Market cap: $30,786,852,900",
       "link": "https://www.nasdaq.com/market-activity/stocks/tdy/earnings"
     },
     {
@@ -686,7 +646,7 @@
       "title": "Halliburton Company (HAL) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $0.63 | Market cap: $26,831,978,500",
+      "description": "Reports time TBD. EPS forecast: $0.63 | Market cap: $26,683,095,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/hal/earnings"
     },
     {
@@ -694,31 +654,31 @@
       "title": "Citizens Financial Group, Inc. (CFG) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $1.48 | Market cap: $26,027,819,000",
+      "description": "Reports time TBD. EPS forecast: $1.48 | Market cap: $25,730,191,400",
       "link": "https://www.nasdaq.com/market-activity/stocks/cfg/earnings"
-    },
-    {
-      "id": "earn-PNFP-2027-01-20",
-      "title": "Pinnacle Financial Partners, Inc. (PNFP) Earnings Call",
-      "category": "earnings",
-      "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $2.71 | Market cap: $14,652,743,700",
-      "link": "https://www.nasdaq.com/market-activity/stocks/pnfp/earnings"
     },
     {
       "id": "earn-CACI-2027-01-20",
       "title": "CACI International, Inc. (CACI) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $7.15 | Market cap: $13,921,489,900",
+      "description": "Reports time TBD. EPS forecast: $7.15 | Market cap: $15,084,723,200",
       "link": "https://www.nasdaq.com/market-activity/stocks/caci/earnings"
+    },
+    {
+      "id": "earn-PNFP-2027-01-20",
+      "title": "Pinnacle Financial Partners, Inc. (PNFP) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-20",
+      "description": "Reports time TBD. EPS forecast: $2.71 | Market cap: $14,543,935,500",
+      "link": "https://www.nasdaq.com/market-activity/stocks/pnfp/earnings"
     },
     {
       "id": "earn-RDY-2027-01-20",
       "title": "Dr. Reddy's Laboratories Ltd (RDY) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $0.15 | Market cap: $12,461,428,700",
+      "description": "Reports time TBD. EPS forecast: $0.15 | Market cap: $12,469,775,400",
       "link": "https://www.nasdaq.com/market-activity/stocks/rdy/earnings"
     },
     {
@@ -726,7 +686,7 @@
       "title": "Ally Financial Inc. (ALLY) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $1.37 | Market cap: $11,514,679,300",
+      "description": "Reports time TBD. EPS forecast: $1.37 | Market cap: $11,169,658,900",
       "link": "https://www.nasdaq.com/market-activity/stocks/ally/earnings"
     },
     {
@@ -734,7 +694,7 @@
       "title": "Knight Transportation, Inc. (KNX) Earnings Call",
       "category": "earnings",
       "date": "2027-01-20",
-      "description": "Reports time TBD. EPS forecast: $0.82 | Market cap: $10,339,595,300",
+      "description": "Reports time TBD. EPS forecast: $0.82 | Market cap: $10,600,038,400",
       "link": "https://www.nasdaq.com/market-activity/stocks/knx/earnings"
     },
     {
@@ -742,7 +702,7 @@
       "title": "Taiwan Semiconductor Manufacturing Company Ltd. (TSM) Earnings Call",
       "category": "earnings",
       "date": "2027-01-21",
-      "description": "Reports time TBD. EPS forecast: $5.17 | Market cap: $1,894,993,230,000",
+      "description": "Reports time TBD. EPS forecast: $5.17 | Market cap: $1,962,158,590,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/tsm/earnings"
     },
     {
@@ -750,7 +710,7 @@
       "title": "Morgan Stanley (MS) Earnings Call",
       "category": "earnings",
       "date": "2027-01-21",
-      "description": "Reports time TBD. EPS forecast: $2.93 | Market cap: $269,383,451,000",
+      "description": "Reports time TBD. EPS forecast: $2.93 | Market cap: $273,593,303,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/ms/earnings"
     },
     {
@@ -758,7 +718,7 @@
       "title": "The Goldman Sachs Group, Inc. (GS) Earnings Call",
       "category": "earnings",
       "date": "2027-01-21",
-      "description": "Reports time TBD. EPS forecast: $15.55 | Market cap: $239,553,577,000",
+      "description": "Reports time TBD. EPS forecast: $15.55 | Market cap: $244,886,733,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/gs/earnings"
     },
     {
@@ -766,7 +726,7 @@
       "title": "BlackRock, Inc. (BLK) Earnings Call",
       "category": "earnings",
       "date": "2027-01-21",
-      "description": "Reports time TBD. EPS forecast: $15.53 | Market cap: $179,717,980,000",
+      "description": "Reports time TBD. EPS forecast: $15.53 | Market cap: $180,127,203,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/blk/earnings"
     },
     {
@@ -774,7 +734,7 @@
       "title": "J.B. Hunt Transport Services, Inc. (JBHT) Earnings Call",
       "category": "earnings",
       "date": "2027-01-21",
-      "description": "Reports time TBD. EPS forecast: $2.03 | Market cap: $21,659,369,500",
+      "description": "Reports time TBD. EPS forecast: $2.03 | Market cap: $22,368,763,900",
       "link": "https://www.nasdaq.com/market-activity/stocks/jbht/earnings"
     },
     {
@@ -782,7 +742,7 @@
       "title": "First Horizon Corporation (FHN) Earnings Call",
       "category": "earnings",
       "date": "2027-01-21",
-      "description": "Reports time TBD. EPS forecast: $0.54 | Market cap: $10,542,640,100",
+      "description": "Reports time TBD. EPS forecast: $0.54 | Market cap: $10,387,255,300",
       "link": "https://www.nasdaq.com/market-activity/stocks/fhn/earnings"
     },
     {
@@ -790,7 +750,7 @@
       "title": "SLB Limited (SLB) Earnings Call",
       "category": "earnings",
       "date": "2027-01-22",
-      "description": "Reports time TBD. EPS forecast: $0.73 | Market cap: $72,945,385,000",
+      "description": "Reports time TBD. EPS forecast: $0.73 | Market cap: $73,668,641,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/slb/earnings"
     },
     {
@@ -798,7 +758,7 @@
       "title": "Ericsson (ERIC) Earnings Call",
       "category": "earnings",
       "date": "2027-01-22",
-      "description": "Reports time TBD. EPS forecast: $0.23 | Market cap: $34,826,064,000",
+      "description": "Reports time TBD. EPS forecast: $0.23 | Market cap: $34,623,783,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/eric/earnings"
     },
     {
@@ -806,7 +766,7 @@
       "title": "First Citizens BancShares, Inc. (FCNCA) Earnings Call",
       "category": "earnings",
       "date": "2027-01-22",
-      "description": "Reports time TBD. EPS forecast: $51.34 | Market cap: $24,747,006,000",
+      "description": "Reports time TBD. EPS forecast: $51.08 | Market cap: $23,782,850,600",
       "link": "https://www.nasdaq.com/market-activity/stocks/fcnca/earnings"
     },
     {
@@ -814,7 +774,7 @@
       "title": "Booz Allen Hamilton Holding Corporation (BAH) Earnings Call",
       "category": "earnings",
       "date": "2027-01-22",
-      "description": "Reports time TBD. EPS forecast: $1.47 | Market cap: $10,355,195,900",
+      "description": "Reports time TBD. EPS forecast: $1.47 | Market cap: $10,445,334,500",
       "link": "https://www.nasdaq.com/market-activity/stocks/bah/earnings"
     },
     {
@@ -822,7 +782,7 @@
       "title": "Nucor Corporation (NUE) Earnings Call",
       "category": "earnings",
       "date": "2027-01-25",
-      "description": "Reports time TBD. EPS forecast: $5.58 | Market cap: $58,231,300,000",
+      "description": "Reports time TBD. EPS forecast: $5.58 | Market cap: $58,199,806,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/nue/earnings"
     },
     {
@@ -830,7 +790,7 @@
       "title": "Baker Hughes Company (BKR) Earnings Call",
       "category": "earnings",
       "date": "2027-01-25",
-      "description": "Reports time TBD. EPS forecast: $0.65 | Market cap: $47,558,529,000",
+      "description": "Reports time TBD. EPS forecast: $0.65 | Market cap: $48,859,460,000",
       "link": "https://www.nasdaq.com/market-activity/stocks/bkr/earnings"
     },
     {
@@ -838,7 +798,7 @@
       "title": "Steel Dynamics, Inc. (STLD) Earnings Call",
       "category": "earnings",
       "date": "2027-01-25",
-      "description": "Reports time TBD. EPS forecast: $6.02 | Market cap: $31,211,049,000",
+      "description": "Reports time TBD. EPS forecast: $6.02 | Market cap: $31,502,596,100",
       "link": "https://www.nasdaq.com/market-activity/stocks/stld/earnings"
     },
     {
@@ -846,7 +806,7 @@
       "title": "W.R. Berkley Corporation (WRB) Earnings Call",
       "category": "earnings",
       "date": "2027-01-25",
-      "description": "Reports time TBD. EPS forecast: $1.20 | Market cap: $28,885,352,400",
+      "description": "Reports time TBD. EPS forecast: $1.20 | Market cap: $28,733,030,400",
       "link": "https://www.nasdaq.com/market-activity/stocks/wrb/earnings"
     },
     {
@@ -854,7 +814,7 @@
       "title": "Ryanair Holdings plc (RYAAY) Earnings Call",
       "category": "earnings",
       "date": "2027-01-25",
-      "description": "Reports time TBD. EPS forecast: ($0.06) | Market cap: $27,516,975,100",
+      "description": "Reports time TBD. EPS forecast: ($0.06) | Market cap: $27,466,858,500",
       "link": "https://www.nasdaq.com/market-activity/stocks/ryaay/earnings"
     },
     {
@@ -862,7 +822,7 @@
       "title": "Brown & Brown, Inc. (BRO) Earnings Call",
       "category": "earnings",
       "date": "2027-01-25",
-      "description": "Reports time TBD. EPS forecast: $0.92 | Market cap: $25,444,079,600",
+      "description": "Reports time TBD. EPS forecast: $0.92 | Market cap: $25,410,910,200",
       "link": "https://www.nasdaq.com/market-activity/stocks/bro/earnings"
     },
     {
@@ -870,7 +830,7 @@
       "title": "Crane Company (CR) Earnings Call",
       "category": "earnings",
       "date": "2027-01-25",
-      "description": "Reports time TBD. EPS forecast: $1.85 | Market cap: $12,637,123,600",
+      "description": "Reports time TBD. EPS forecast: $1.85 | Market cap: $12,764,356,600",
       "link": "https://www.nasdaq.com/market-activity/stocks/cr/earnings"
     },
     {
@@ -878,7 +838,7 @@
       "title": "Graco Inc. (GGG) Earnings Call",
       "category": "earnings",
       "date": "2027-01-25",
-      "description": "Reports time TBD. EPS forecast: $0.80 | Market cap: $11,417,105,400",
+      "description": "Reports time TBD. EPS forecast: $0.80 | Market cap: $11,579,084,800",
       "link": "https://www.nasdaq.com/market-activity/stocks/ggg/earnings"
     },
     {
@@ -886,8 +846,552 @@
       "title": "AGNC Investment Corp. (AGNC) Earnings Call",
       "category": "earnings",
       "date": "2027-01-25",
-      "description": "Reports time TBD. EPS forecast: $0.37 | Market cap: $10,203,183,100",
+      "description": "Reports time TBD. EPS forecast: $0.37 | Market cap: $10,012,111,900",
       "link": "https://www.nasdaq.com/market-activity/stocks/agnc/earnings"
+    },
+    {
+      "id": "earn-UNH-2027-01-26",
+      "title": "UnitedHealth Group Incorporated (UNH) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $2.28 | Market cap: $321,896,120,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/unh/earnings"
+    },
+    {
+      "id": "earn-RTX-2027-01-26",
+      "title": "RTX Corporation (RTX) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $1.82 | Market cap: $274,962,022,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/rtx/earnings"
+    },
+    {
+      "id": "earn-TXN-2027-01-26",
+      "title": "Texas Instruments Incorporated (TXN) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $2.61 | Market cap: $260,287,480,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/txn/earnings"
+    },
+    {
+      "id": "earn-NEE-2027-01-26",
+      "title": "NextEra Energy, Inc. (NEE) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $0.59 | Market cap: $183,451,353,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/nee/earnings"
+    },
+    {
+      "id": "earn-UNP-2027-01-26",
+      "title": "Union Pacific Corporation (UNP) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $3.31 | Market cap: $180,378,763,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/unp/earnings"
+    },
+    {
+      "id": "earn-BA-2027-01-26",
+      "title": "Boeing Company (The) (BA) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: ($0.47) | Market cap: $137,014,591,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/ba/earnings"
+    },
+    {
+      "id": "earn-STX-2027-01-26",
+      "title": "Seagate Technology Holdings PLC (STX) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $8.97 | Market cap: $132,543,996,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/stx/earnings"
+    },
+    {
+      "id": "earn-UPS-2027-01-26",
+      "title": "United Parcel Service, Inc. (UPS) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $2.77 | Market cap: $100,269,031,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/ups/earnings"
+    },
+    {
+      "id": "earn-HCA-2027-01-26",
+      "title": "HCA Healthcare, Inc. (HCA) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $8.16 | Market cap: $95,447,163,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/hca/earnings"
+    },
+    {
+      "id": "earn-NOC-2027-01-26",
+      "title": "Northrop Grumman Corporation (NOC) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $7.97 | Market cap: $80,353,092,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/noc/earnings"
+    },
+    {
+      "id": "earn-GM-2027-01-26",
+      "title": "General Motors Company (GM) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $2.48 | Market cap: $69,052,957,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/gm/earnings"
+    },
+    {
+      "id": "earn-KMB-2027-01-26",
+      "title": "Kimberly-Clark Corporation (KMB) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $1.66 | Market cap: $67,056,300,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/kmb/earnings"
+    },
+    {
+      "id": "earn-PCAR-2027-01-26",
+      "title": "PACCAR Inc. (PCAR) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $1.70 | Market cap: $57,483,854,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/pcar/earnings"
+    },
+    {
+      "id": "earn-ROP-2027-01-26",
+      "title": "Roper Technologies, Inc. (ROP) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $5.98 | Market cap: $48,379,294,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/rop/earnings"
+    },
+    {
+      "id": "earn-SYY-2027-01-26",
+      "title": "Sysco Corporation (SYY) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $1.06 | Market cap: $40,238,211,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/syy/earnings"
+    },
+    {
+      "id": "earn-PPG-2027-01-26",
+      "title": "PPG Industries, Inc. (PPG) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $1.69 | Market cap: $27,325,329,400",
+      "link": "https://www.nasdaq.com/market-activity/stocks/ppg/earnings"
+    },
+    {
+      "id": "earn-PKG-2027-01-26",
+      "title": "Packaging Corporation of America (PKG) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $2.80 | Market cap: $21,658,021,900",
+      "link": "https://www.nasdaq.com/market-activity/stocks/pkg/earnings"
+    },
+    {
+      "id": "earn-SYF-2027-01-26",
+      "title": "Synchrony Financial (SYF) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $2 | Market cap: $20,948,203,500",
+      "link": "https://www.nasdaq.com/market-activity/stocks/syf/earnings"
+    },
+    {
+      "id": "earn-FFIV-2027-01-26",
+      "title": "F5, Inc. (FFIV) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $3.36 | Market cap: $18,886,840,300",
+      "link": "https://www.nasdaq.com/market-activity/stocks/ffiv/earnings"
+    },
+    {
+      "id": "earn-MANH-2027-01-26",
+      "title": "Manhattan Associates, Inc. (MANH) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $0.91 | Market cap: $14,991,000,600",
+      "link": "https://www.nasdaq.com/market-activity/stocks/manh/earnings"
+    },
+    {
+      "id": "earn-LOGI-2027-01-26",
+      "title": "Logitech International S.A. (LOGI) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $1.46 | Market cap: $14,040,036,400",
+      "link": "https://www.nasdaq.com/market-activity/stocks/logi/earnings"
+    },
+    {
+      "id": "earn-IVZ-2027-01-26",
+      "title": "Invesco Plc (IVZ) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $0.79 | Market cap: $12,895,778,800",
+      "link": "https://www.nasdaq.com/market-activity/stocks/ivz/earnings"
+    },
+    {
+      "id": "earn-INIO-2027-01-26",
+      "title": "INNIO N.V. (INIO) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $0.17 | Market cap: $11,820,000,300",
+      "link": "https://www.nasdaq.com/market-activity/stocks/inio/earnings"
+    },
+    {
+      "id": "earn-NXT-2027-01-26",
+      "title": "Nextpower Inc. (NXT) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $0.76 | Market cap: $11,618,408,400",
+      "link": "https://www.nasdaq.com/market-activity/stocks/nxt/earnings"
+    },
+    {
+      "id": "earn-AIT-2027-01-26",
+      "title": "Applied Industrial Technologies, Inc. (AIT) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $2.80 | Market cap: $11,044,321,300",
+      "link": "https://www.nasdaq.com/market-activity/stocks/ait/earnings"
+    },
+    {
+      "id": "earn-BXP-2027-01-26",
+      "title": "BXP, Inc. (BXP) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-26",
+      "description": "Reports time TBD. EPS forecast: $1.84 | Market cap: $10,168,943,600",
+      "link": "https://www.nasdaq.com/market-activity/stocks/bxp/earnings"
+    },
+    {
+      "id": "earn-MSFT-2027-01-27",
+      "title": "Microsoft Corporation (MSFT) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $4.86 | Market cap: $3,538,878,730,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/msft/earnings"
+    },
+    {
+      "id": "earn-TSLA-2027-01-27",
+      "title": "Tesla, Inc.  (TSLA) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.24 | Market cap: $1,678,301,460,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/tsla/earnings"
+    },
+    {
+      "id": "earn-META-2027-01-27",
+      "title": "Meta Platforms, Inc. (META) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $8.14 | Market cap: $1,652,098,730,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/meta/earnings"
+    },
+    {
+      "id": "earn-ASML-2027-01-27",
+      "title": "ASML Holding N.V. (ASML) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $17.08 | Market cap: $505,456,001,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/asml/earnings"
+    },
+    {
+      "id": "earn-LRCX-2027-01-27",
+      "title": "Lam Research Corporation (LRCX) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $2.34 | Market cap: $248,722,440,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/lrcx/earnings"
+    },
+    {
+      "id": "earn-IBM-2027-01-27",
+      "title": "International Business Machines Corporation (IBM) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $4.63 | Market cap: $238,794,228,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/ibm/earnings"
+    },
+    {
+      "id": "earn-GEV-2027-01-27",
+      "title": "GE Vernova Inc. (GEV) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $6.89 | Market cap: $216,844,632,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/gev/earnings"
+    },
+    {
+      "id": "earn-APH-2027-01-27",
+      "title": "Amphenol Corporation (APH) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.82 | Market cap: $202,133,717,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/aph/earnings"
+    },
+    {
+      "id": "earn-DHR-2027-01-27",
+      "title": "Danaher Corporation (DHR) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $2.49 | Market cap: $160,883,425,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/dhr/earnings"
+    },
+    {
+      "id": "earn-T-2027-01-27",
+      "title": "AT&T Inc. (T) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports before market open. EPS forecast: $0.53 | Market cap: $155,275,706,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/t/earnings"
+    },
+    {
+      "id": "earn-PGR-2027-01-27",
+      "title": "Progressive Corporation (The) (PGR) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $4.05 | Market cap: $132,888,306,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/pgr/earnings"
+    },
+    {
+      "id": "earn-SCCO-2027-01-27",
+      "title": "Southern Copper Corporation (SCCO) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $2.17 | Market cap: $127,183,430,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/scco/earnings"
+    },
+    {
+      "id": "earn-SBUX-2027-01-27",
+      "title": "Starbucks Corporation (SBUX) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.75 | Market cap: $125,422,404,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/sbux/earnings"
+    },
+    {
+      "id": "earn-ADP-2027-01-27",
+      "title": "Automatic Data Processing, Inc. (ADP) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $2.91 | Market cap: $125,201,900,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/adp/earnings"
+    },
+    {
+      "id": "earn-GD-2027-01-27",
+      "title": "General Dynamics Corporation (GD) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $4.51 | Market cap: $100,382,704,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/gd/earnings"
+    },
+    {
+      "id": "earn-GLW-2027-01-27",
+      "title": "Corning Incorporated (GLW) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.98 | Market cap: $99,689,947,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/glw/earnings"
+    },
+    {
+      "id": "earn-WM-2027-01-27",
+      "title": "Waste Management, Inc. (WM) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $2.06 | Market cap: $97,201,857,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/wm/earnings"
+    },
+    {
+      "id": "earn-NOW-2027-01-27",
+      "title": "ServiceNow, Inc. (NOW) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.62 | Market cap: $93,461,520,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/now/earnings"
+    },
+    {
+      "id": "earn-CP-2027-01-27",
+      "title": "Canadian Pacific Kansas City Limited (CP) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $1.10 | Market cap: $83,477,799,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/cp/earnings"
+    },
+    {
+      "id": "earn-ELV-2027-01-27",
+      "title": "Elevance Health, Inc. (ELV) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $2.10 | Market cap: $82,991,391,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/elv/earnings"
+    },
+    {
+      "id": "earn-URI-2027-01-27",
+      "title": "United Rentals, Inc. (URI) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $13.90 | Market cap: $69,693,309,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/uri/earnings"
+    },
+    {
+      "id": "earn-HONA-2027-01-27",
+      "title": "Honeywell Aerospace Inc. (HONA) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $2.13 | Market cap: $52,880,908,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/hona/earnings"
+    },
+    {
+      "id": "earn-MSCI-2027-01-27",
+      "title": "MSCI Inc. (MSCI) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $5.09 | Market cap: $47,754,850,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/msci/earnings"
+    },
+    {
+      "id": "earn-TEVA-2027-01-27",
+      "title": "Teva Pharmaceutical Industries Limited (TEVA) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.67 | Market cap: $46,731,411,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/teva/earnings"
+    },
+    {
+      "id": "earn-UMC-2027-01-27",
+      "title": "United Microelectronics Corporation (UMC) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.19 | Market cap: $35,146,134,000",
+      "link": "https://www.nasdaq.com/market-activity/stocks/umc/earnings"
+    },
+    {
+      "id": "earn-RJF-2027-01-27",
+      "title": "Raymond James Financial, Inc. (RJF) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $3.33 | Market cap: $30,800,306,200",
+      "link": "https://www.nasdaq.com/market-activity/stocks/rjf/earnings"
+    },
+    {
+      "id": "earn-OTIS-2027-01-27",
+      "title": "Otis Worldwide Corporation (OTIS) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $1.09 | Market cap: $30,030,444,500",
+      "link": "https://www.nasdaq.com/market-activity/stocks/otis/earnings"
+    },
+    {
+      "id": "earn-CLS-2027-01-27",
+      "title": "Celestica, Inc. (CLS) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $3.46 | Market cap: $29,032,247,300",
+      "link": "https://www.nasdaq.com/market-activity/stocks/cls/earnings"
+    },
+    {
+      "id": "earn-ARXS-2027-01-27",
+      "title": "Arxis, Inc. (ARXS) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.22 | Market cap: $24,154,884,100",
+      "link": "https://www.nasdaq.com/market-activity/stocks/arxs/earnings"
+    },
+    {
+      "id": "earn-LVS-2027-01-27",
+      "title": "Las Vegas Sands Corp. (LVS) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.75 | Market cap: $22,809,862,100",
+      "link": "https://www.nasdaq.com/market-activity/stocks/lvs/earnings"
+    },
+    {
+      "id": "earn-LUV-2027-01-27",
+      "title": "Southwest Airlines Company (LUV) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.74 | Market cap: $22,649,006,100",
+      "link": "https://www.nasdaq.com/market-activity/stocks/luv/earnings"
+    },
+    {
+      "id": "earn-GIB-2027-01-27",
+      "title": "CGI Inc. (GIB) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $1.64 | Market cap: $17,240,096,800",
+      "link": "https://www.nasdaq.com/market-activity/stocks/gib/earnings"
+    },
+    {
+      "id": "earn-CHRW-2027-01-27",
+      "title": "C.H. Robinson Worldwide, Inc. (CHRW) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $1.59 | Market cap: $16,723,420,200",
+      "link": "https://www.nasdaq.com/market-activity/stocks/chrw/earnings"
+    },
+    {
+      "id": "earn-NVR-2027-01-27",
+      "title": "NVR, Inc. (NVR) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $96.83 | Market cap: $15,118,799,900",
+      "link": "https://www.nasdaq.com/market-activity/stocks/nvr/earnings"
+    },
+    {
+      "id": "earn-FICO-2027-01-27",
+      "title": "Fair Isaac Corporation (FICO) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $8.42 | Market cap: $14,636,314,600",
+      "link": "https://www.nasdaq.com/market-activity/stocks/fico/earnings"
+    },
+    {
+      "id": "earn-TXT-2027-01-27",
+      "title": "Textron Inc. (TXT) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $1.81 | Market cap: $14,104,242,200",
+      "link": "https://www.nasdaq.com/market-activity/stocks/txt/earnings"
+    },
+    {
+      "id": "earn-NLY-2027-01-27",
+      "title": "Annaly Capital Management Inc. (NLY) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.78 | Market cap: $13,803,359,200",
+      "link": "https://www.nasdaq.com/market-activity/stocks/nly/earnings"
+    },
+    {
+      "id": "earn-SEIC-2027-01-27",
+      "title": "SEI Investments Company (SEIC) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $1.67 | Market cap: $12,604,703,700",
+      "link": "https://www.nasdaq.com/market-activity/stocks/seic/earnings"
+    },
+    {
+      "id": "earn-ELS-2027-01-27",
+      "title": "Equity Lifestyle Properties, Inc. (ELS) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $0.82 | Market cap: $12,335,772,700",
+      "link": "https://www.nasdaq.com/market-activity/stocks/els/earnings"
+    },
+    {
+      "id": "earn-LII-2027-01-27",
+      "title": "Lennox International, Inc. (LII) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $3.44 | Market cap: $12,119,020,500",
+      "link": "https://www.nasdaq.com/market-activity/stocks/lii/earnings"
+    },
+    {
+      "id": "earn-SF-2027-01-27",
+      "title": "Stifel Financial Corporation (SF) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $1.86 | Market cap: $10,163,026,900",
+      "link": "https://www.nasdaq.com/market-activity/stocks/sf/earnings"
+    },
+    {
+      "id": "earn-LFUS-2027-01-27",
+      "title": "Littelfuse, Inc. (LFUS) Earnings Call",
+      "category": "earnings",
+      "date": "2027-01-27",
+      "description": "Reports time TBD. EPS forecast: $5.15 | Market cap: $10,041,006,100",
+      "link": "https://www.nasdaq.com/market-activity/stocks/lfus/earnings"
     }
   ]
 }
